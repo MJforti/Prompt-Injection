@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return backendUrl ? [{ source: "/api/:path*", destination: `${backendUrl}/api/:path*` }] : [];
   },
+  transpilePackages: ["three", "@react-three/fiber", "@react-three/drei"],
   turbopack: {
     rules: {
       "*.css": {
