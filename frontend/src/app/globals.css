@@ -39,14 +39,16 @@
 }
 
 body {
-  background: #f5f6f9;
+  background: #f0ede8;
   color: #1e293b;
   font-family: var(--font-sans);
 }
 
 @layer components {
   .card {
-    @apply rounded-xl border border-slate-200 bg-white shadow-[0_1px_2px_rgba(15,31,61,0.05)];
+    @apply rounded-xl border backdrop-blur-xl shadow-sm;
+    background: rgba(255, 255, 255, 0.45);
+    border-color: rgba(255, 255, 255, 0.60);
   }
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy-600 disabled:cursor-not-allowed disabled:opacity-50;
