@@ -5,11 +5,11 @@ name = "contextshield-backend"
 version = "1.0.0"
 requires-python = ">=3.11"
 dependencies = [
-    "fastapi==0.165.0",
+    "fastapi==0.170.3",
     "pydantic==2.14.4",
-    "httpx==0.28.1",
-    "python-dotenv==1.2.4",
-    "reportlab==5.1.0",
+    "httpx==0.29.0",
+    "python-dotenv==1.2.5",
+    "reportlab==5.2.0",
 ]
 
 [tool.vercel]
